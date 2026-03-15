@@ -1,0 +1,13 @@
+== Error code formatting
+Error codes in this app are formatted like this:
+
+`+[ERRXX]+`
+
+XX is replaced with the error code number, e.g., 01 and 02.
+
+== Error codes
+=== [ERR01]
+WIP
+
+=== [ERR02]
+WIP
