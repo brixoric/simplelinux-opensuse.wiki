@@ -1,4 +1,4 @@
-Welcome to the wiki!
+# Welcome to the wiki!
 
 Here you will find links for various things such as:
 * How to use
